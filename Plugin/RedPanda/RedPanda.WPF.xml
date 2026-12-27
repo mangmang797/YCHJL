@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>RedPanda.WPF</name>
+    </assembly>
+    <members>
+        <member name="T:RedPanda.WPF.ChatWindow">
+            <summary>
+            ChatWindow
+            </summary>
+        </member>
+        <member name="M:RedPanda.WPF.ChatWindow.InitializeComponent">
+            <summary>
+            InitializeComponent
+            </summary>
+        </member>
+        <member name="T:RedPanda.WPF.TestReq">
+            <summary>
+            测试
+            </summary>
+        </member>
+        <member name="F:RedPanda.WPF.TestReq.a">
+            <summary>
+            a
+            </summary>
+        </member>
+    </members>
+</doc>

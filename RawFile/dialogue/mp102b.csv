@@ -1,0 +1,18 @@
+ID¦NextID¦SpeakerName¦CharacterId¦Portrait¦Position¦Text¦Voice¦¦Choices¦EventType¦EventCode
+102001¦102002¦夏侯仪之母¦Xiahouyizhimu¦Xiahouyizhimu¦R¦阿仪,起床啦!¦¦¦¦¦
+102002¦¦夏侯仪¦Xiahouyi¦Xiahouyi¦L¦嗯......¦¦¦¦¦
+102003¦102004¦夏侯仪¦Xiahouyi¦Xiahouyi¦L¦....是梦?¦¦¦¦¦
+102004¦102005¦夏侯仪之母¦Xiahouyizhimu¦Xiahouyizhimu¦R¦都日上三竿了,怎么还不起床?\r我的儿子何时变成一条小懒虫啦?¦¦¦¦¦
+102005¦102006¦夏侯仪¦Xiahouyi¦Xiahouyi¦L¦娘,不是我贪睡啦.\r刚刚我做了个好奇怪的梦,\r也不知是不是这个梦的缘故,\r就昏昏沉沉的一路睡到现在.¦¦¦¦¦
+102006¦102007¦夏侯仪之母¦Xiahouyizhimu¦Xiahouyizhimu¦R¦怎么样的怪梦?\r该不会是给什么鬼魅给缠身了吧?¦¦¦¦¦
+102007¦102008¦夏侯仪¦Xiahouyi¦Xiahouyi¦L¦眼睛一睁开就忘了大半,大多记不得了,\r只是..有种很怀念的感觉.\r娘,不用担心啦,我想应该没有大碍的.¦¦¦¦¦
+102008¦102009¦夏侯仪之母¦Xiahouyizhimu¦Xiahouyizhimu¦R¦那就好.起床后快去梳洗,\r锅子里的鸡汤已经熬好了,就等着你送过去啦.¦¦¦¦¦
+102009¦102010¦夏侯仪¦Xiahouyi¦Xiahouyi¦L¦什么鸡汤?¦¦¦¦¦
+102010¦102011¦夏侯仪之母¦Xiahouyizhimu¦Xiahouyizhimu¦R¦<color=blue>给高老丈养身子的鸡汤啊.</color>\r怎么,自动高老丈卧病在床以来,你不是每天三餐送汤粥过去给他么?怎么连这个都忘了?¦¦¦¦¦
+102011¦102012¦夏侯仪¦Xiahouyi¦Xiahouyi¦L¦啊,对..是啊.\r想是我睡昏了头,脑袋有点不清楚.我这就去.¦¦¦¦¦
+102012¦¦夏侯仪之母¦Xiahouyizhimu¦Xiahouyizhimu¦R¦那我去厨房忙啦.¦¦¦¦¦
+102013¦¦夏侯仪¦Xiahouyi¦Xiahouyi¦L¦还是不行,怎么样也会想不起梦中的场景....\r算啦,还是赶快起床办事吧.¦¦¦¦¦
+102014¦102015¦夏侯仪¦Xiahouyi¦Xiahouyi¦L¦衣柜里只有一件布袍....就带着好了.¦¦¦¦GetItem ¦布袍
+102015¦¦¦¦¦¦找到了一件布袍!¦¦¦¦PlotEvent¦mp102b_bupao 
+102016¦102017¦夏侯仪¦Xiahouyi¦Xiahouyi¦L¦嗯,我记得平常存的一些小钱都放在这里....¦¦¦¦GetMoney¦20
+102017¦¦¦¦¦¦获得了二十两银子!¦¦¦¦PlotEvent¦mp102b_qian 

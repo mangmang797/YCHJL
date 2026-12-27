@@ -1,0 +1,7 @@
+{
+  "comfyui": "127.0.0.1:8188",
+  "ollama": "http://localhost:11434",
+  "mcp": 18800,
+  "ollama_model": [ "qwen3.5:9b" ],
+  "qwen_tokenplan_key_file": "key_qwen.txt"
+}

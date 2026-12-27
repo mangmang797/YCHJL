@@ -1,0 +1,4 @@
+ID¦NextID¦SpeakerName¦CharacterId¦Portrait¦Position¦Text¦Voice¦¦Choices¦EventType¦EventCode
+102100¦102101¦夏侯仪¦Xiahouyi¦Xiahouyi¦L¦啊,要送去给老丈的鸡汤在这里.¦¦¦¦¦
+102101¦¦¦¦¦¦获得了鸡汤!¦¦¦¦PlotEvent¦鸡汤
+102102¦¦夏侯仪之母¦Xiahouyizhimu¦Xiahouyizhimu¦R¦有事就快去办吧,\r男孩子做事别拖拖拉拉的.¦¦¦¦¦

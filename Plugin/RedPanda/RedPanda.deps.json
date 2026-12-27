@@ -1,0 +1,57 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "RedPanda/1.0.0": {
+        "dependencies": {
+          "LazyCat": "1.0.17"
+        },
+        "runtime": {
+          "RedPanda.dll": {}
+        }
+      },
+      "LazyCat/1.0.17": {
+        "runtime": {
+          "lib/net10.0/LazyCat.Base.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          },
+          "lib/net10.0/LazyCat.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/win-x64/native/joltc_double.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/yogacore.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "RedPanda/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "LazyCat/1.0.17": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-TcJv0X+uX9G2HcQVYgQ0QYN+WorAWisA6oFs8YbhOgwCffOwYwBaPKu3MFDQY1EpVdfHSezX4DZRvJhgxH3Okg==",
+      "path": "lazycat/1.0.17",
+      "hashPath": "lazycat.1.0.17.nupkg.sha512"
+    }
+  }
+}

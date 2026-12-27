@@ -1,0 +1,240 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>RedPanda</name>
+    </assembly>
+    <members>
+        <member name="M:RedPanda.AgentSystem.ReplaceLazyCatType(System.String)">
+            <summary>
+            将 "LazyCat.Reqs.XXXX, LazyCat.Reqs" 替换为 "XXXX"
+            </summary>
+        </member>
+        <member name="T:RedPanda.AIJobStatus">
+            <summary>
+            AI 任务查询状态结果
+            </summary>
+        </member>
+        <member name="T:RedPanda.AIJobState">
+            <summary>
+            AI 任务状态
+            </summary>
+        </member>
+        <member name="F:RedPanda.ComfyUIClient.OnProgress">
+            <summary>
+            采样进度回调：(当前步数, 总步数)
+            </summary>
+        </member>
+        <member name="F:RedPanda.ComfyUIClient.OnExecutingNode">
+            <summary>
+            当前正在执行的节点回调：node_id (为 null 时表示所有节点执行完毕)
+            </summary>
+        </member>
+        <member name="M:RedPanda.ComfyUIClient.#ctor(System.String,System.Net.Http.HttpClient)">
+            <summary>
+            初始化 ComfyUI 客户端
+            </summary>
+            <param name="serverAddress">ComfyUI 地址（如 127.0.0.1:8188）</param>
+            <param name="httpClient">可复用的 HttpClient 实例</param>
+        </member>
+        <member name="M:RedPanda.ComfyUIClient.ConnectWebSocketAsync(System.Threading.CancellationToken)">
+            <summary>
+            连接 WebSocket 并开始监听实时事件
+            </summary>
+        </member>
+        <member name="M:RedPanda.ComfyUIClient.PostPromptAsync(System.Text.Json.Nodes.JsonNode,System.Threading.CancellationToken)">
+            <summary>
+            提交任务 (POST /prompt)
+            </summary>
+            <param name="workflowApiJson">工作流 API JSON 节点数据</param>
+            <returns>返回生成的 Prompt ID</returns>
+        </member>
+        <member name="M:RedPanda.ComfyUIClient.GetHistoryAsync(System.String,System.Threading.CancellationToken)">
+            <summary>
+            获取指定 Prompt 的历史记录和输出结果 (GET /history/{promptId})
+            </summary>
+        </member>
+        <member name="M:RedPanda.ComfyUIClient.GetFileAsync(System.String,System.String,System.String,System.Threading.CancellationToken)">
+            <summary>
+            下载生成的图片/文件 (GET /view)
+            </summary>
+        </member>
+        <member name="M:RedPanda.ComfyUIClient.UploadImageAsync(System.String,System.Boolean,System.Threading.CancellationToken)">
+            <summary>
+            上传本地文件到 ComfyUI (POST /upload/image)
+            </summary>
+            <param name="localFilePath">本地图片文件路径</param>
+            <param name="overwrite">是否覆盖同名文件 (默认 true)</param>
+            <returns>返回 ComfyUI 服务端保存的文件名（直接填入 LoadImage 节点的 image 字段）</returns>
+        </member>
+        <member name="M:RedPanda.ComfyUIClient.UploadImageAsync(System.Byte[],System.String,System.Boolean,System.Threading.CancellationToken)">
+            <summary>
+            上传图片字节数据到 ComfyUI (POST /upload/image)
+            </summary>
+        </member>
+        <member name="M:RedPanda.LLM.BaseHttpLLM.TryParseStreamLine(System.String,System.String@,System.Boolean@,System.String@)">
+            <summary>
+            解析单行流式数据；返回 false 表示跳过该行（如 SSE 空行或非 data 行）
+            </summary>
+        </member>
+        <member name="P:RedPanda.LLM.ChatConfig.MaxAutoSteps">
+            <summary>
+            最大自动执行步数
+            </summary>
+        </member>
+        <member name="P:RedPanda.LLM.ChatConfig.EnableThinkingMode">
+            <summary>
+            是否开启思考模式
+            </summary>
+        </member>
+        <member name="P:RedPanda.LLM.ChatConfig.HideToolMessages">
+            <summary>
+            是否隐藏 tool 角色消息
+            </summary>
+        </member>
+        <member name="P:RedPanda.LLM.ChatConfig.MaxContextChars">
+            <summary>
+            上下文最大字符总长度
+            </summary>
+        </member>
+        <member name="P:RedPanda.LLM.ChatConfig.MaxContextImages">
+            <summary>
+            上下文保留的最大图片数量
+            </summary>
+        </member>
+        <member name="P:RedPanda.LLM.ChatConfig.AllowWriteCS">
+            <summary>
+            是否允许写入 .cs 代码文件
+            </summary>
+        </member>
+        <member name="P:RedPanda.LLM.ChatConfig.AllowFileIO">
+            <summary>
+            写代码时是否允许包含文件 IO 操作（File / Directory / FileStream 等）
+            </summary>
+        </member>
+        <member name="P:RedPanda.LLM.ChatConfig.AllowHighRiskOperations">
+            <summary>
+            写代码时是否允许包含其他高危操作（Process / unsafe / DllImport / Net / 反射等）
+            </summary>
+        </member>
+        <member name="P:RedPanda.LLM.ChatConfig.MCP">
+            <summary>
+            是否开启 Http MCP 服务
+            </summary>
+        </member>
+        <member name="M:RedPanda.LLM.ChatConfig.Normalize">
+            <summary>
+            校验并修正配置边界值
+            </summary>
+        </member>
+        <member name="P:RedPanda.LLM.IChatConfigService.Current">
+            <summary>
+            获取当前内存中的配置快照（线程安全，返回副本防止外部误改）
+            </summary>
+        </member>
+        <member name="E:RedPanda.LLM.IChatConfigService.ConfigChanged">
+            <summary>
+            配置变更事件（保存 / 局部更新 / 重置成功后触发）
+            </summary>
+        </member>
+        <member name="M:RedPanda.LLM.IChatConfigService.LoadAsync">
+            <summary>
+            启动时调用：从 config.json 加载配置；若不存在或损坏则初始化默认配置并落盘
+            </summary>
+        </member>
+        <member name="M:RedPanda.LLM.IChatConfigService.SaveAsync(RedPanda.LLM.ChatConfig)">
+            <summary>
+            全量保存配置到 config.json
+            </summary>
+        </member>
+        <member name="M:RedPanda.LLM.IChatConfigService.UpdateAsync(System.Action{RedPanda.LLM.ChatConfig})">
+            <summary>
+            原子地基于最新配置修改部分字段并保存
+            </summary>
+        </member>
+        <member name="M:RedPanda.LLM.IChatConfigService.ResetAsync">
+            <summary>
+            恢复默认配置并保存
+            </summary>
+        </member>
+        <member name="T:RedPanda.Reqs.CaptureModelViewReq">
+            <summary>
+            截取节点6视图
+            </summary>
+        </member>
+        <member name="F:RedPanda.Reqs.CaptureModelViewReq.scene_id">
+            <summary>
+            场景 ID，忽略时回退为当前激活场景
+            </summary>
+        </member>
+        <member name="F:RedPanda.Reqs.CaptureModelViewReq.node_id">
+            <summary>
+            目标节点id
+            </summary>
+        </member>
+        <member name="F:RedPanda.Reqs.CaptureModelViewReq.pixel">
+            <summary>
+            百万像素
+            </summary>
+        </member>
+        <member name="T:RedPanda.Reqs.WriteCSReq">
+            <summary>
+            写入代码
+            </summary>
+        </member>
+        <member name="F:RedPanda.Reqs.WriteCSReq.url">
+            <summary>
+            写入资源路径 例:res://test.cs
+            </summary>
+        </member>
+        <member name="F:RedPanda.Reqs.WriteCSReq.content">
+            <summary>
+            cs代码
+            </summary>
+        </member>
+        <member name="T:RedPanda.Reqs.ImageTo3DModelReq">
+            <summary>
+            图生3D模型
+            </summary>
+        </member>
+        <member name="F:RedPanda.Reqs.ImageTo3DModelReq.url">
+            <summary>
+            必填 2D纹理的res_url 或者 图像文件路径
+            </summary>
+        </member>
+        <member name="F:RedPanda.Reqs.ImageTo3DModelReq.face_count">
+            <summary>
+            可选 面数(默认50000) 
+            </summary>
+        </member>
+        <member name="F:RedPanda.Reqs.ImageTo3DModelReq.tex_size">
+            <summary>
+            可选 纹理大小(默认2048)
+            </summary>
+        </member>
+        <member name="T:RedPanda.Reqs.PreviewImageReq">
+            <summary>
+            查看纹理图像
+            </summary>
+        </member>
+        <member name="F:RedPanda.Reqs.PreviewImageReq.url">
+            <summary>
+            纹理res_url 或者 图像文件路径
+            </summary>
+        </member>
+        <member name="T:RedPanda.Reqs.Text2ImageReq">
+            <summary>
+            文生图
+            </summary>
+        </member>
+        <member name="F:RedPanda.Reqs.Text2ImageReq.prompt">
+            <summary>
+            提示词
+            </summary>
+        </member>
+        <member name="F:RedPanda.Reqs.Text2ImageReq.seed">
+            <summary>
+            随机种子
+            </summary>
+        </member>
+    </members>
+</doc>

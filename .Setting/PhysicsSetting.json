@@ -1,0 +1,1 @@
+{"ID":2926636226,"name":"PhysicsSetting","type":"LazyCat.Core.Settings.PhysicsSetting, LazyCat.Core","json":"{\"MaxBodies\":10240,\"NumBodyMutexes\":0,\"MaxBodyPairs\":65536,\"MaxContactConstraints\":10240}"}

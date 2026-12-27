@@ -1,0 +1,15 @@
+Code¦Type¦Name¦NeedsMovement¦WindupAnim¦WindupDuration¦RecoveryAnim¦RecoveryDuration¦Power¦TargetType¦EffectPrefab¦SoundCode¦Description¦Cost¦CostType
+Attack¦Attack¦普通攻击¦true¦Mov¦0.3¦Atk¦0.35¦1¦SingleEnemy¦¦snd_slash¦近身快速挥刀斩击¦0¦MP
+Shoot¦Attack¦普通攻击¦false¦Atk¦0.3¦Stn¦0.35¦1¦SingleEnemy¦¦snd_slash¦远程攻击¦0¦MP
+Item¦Item¦使用道具¦false¦Chant¦0.2¦Item_Use¦0.3¦0.3¦Self¦¦snd_heal¦使用随身携带的疗伤或辅助药品道具¦0¦MP
+skill_lihuoshenjue¦Spell¦离火神诀¦false¦Chant¦0.35¦Cast_Fire¦0.45¦1.5¦SingleEnemy¦res://VFX/Spells/LihuoShenjue.res¦snd_spell_fire¦引离火之气应地脉之向而发，可凭空造出烈焰焚烧一名敌人。¦10¦MP
+skill_tianshuangxuewu¦Spell¦天霜雪舞¦false¦Chant¦0.35¦Cast_Ice¦0.45¦1.5¦SingleEnemy¦res://VFX/Spells/TianshuangXuewu.res¦snd_spell_ice¦凝肃冰之精化作狂乱飞雪，对单个敌方目标造成刺骨冰霜创伤。¦10¦MP
+skill_heianmingyu¦Spell¦黑暗冥狱¦false¦Chant¦0.4¦Cast_Dark¦0.5¦1.6¦SingleEnemy¦res://VFX/Spells/HeianMingyu.res¦snd_spell_dark¦自九幽冥界引出幽邃暗气，噬咬目标的精魄神识。¦10¦MP
+skill_motianjianglin¦Spell¦魔天降临¦false¦Chant¦0.45¦Cast_Dark¦0.55¦1.8¦SingleEnemy¦res://VFX/Spells/MotianJianglin.res¦snd_spell_dark_heavy¦引动域外真魔戾气降临，重创敌人的同时大幅削减其防护。¦15¦MP
+skill_fenyanzhizhen¦Spell¦焚炎之阵¦false¦Chant_Long¦0.5¦Cast_Fire¦0.6¦2¦AllEnemies¦res://VFX/Spells/FenyanZhizhen.res¦snd_spell_fire_aoe¦唤起地面交错的烈火之阵，灼烧并重创全体敌人。¦20¦MP
+skill_binghuazhizhen¦Spell¦冰华之阵¦false¦Chant_Long¦0.5¦Cast_Ice¦0.6¦2¦AllEnemies¦res://VFX/Spells/BinghuaZhizhen.res¦snd_spell_ice_aoe¦地面结出极寒冰刺之阵，冰冻并重创敌方全阵。¦20¦MP
+skill_duopo_guizhou¦Spell¦夺魄鬼咒¦false¦Chant¦0.4¦Cast_Dark¦0.5¦1.4¦SingleEnemy¦res://VFX/Spells/Duopo.res¦snd_spell_ghost¦勾引目标三魂七魄的恶毒邪咒，造成暗属性创伤并附带异常状态。¦20¦MP
+skill_kuangmo_dafa¦Spell¦狂魔大法¦false¦Chant¦0.3¦Cast_Buff¦0.4¦1¦Self¦res://VFX/Spells/Kuangmo.res¦snd_buff_roar¦激发全身潜藏的狂暴戾气，短时间内大幅提升自身的攻击威力。¦20¦MP
+skill_bishijiuxu¦Skill¦避实就虚¦true¦Dash¦0.25¦Atk_Pierce¦0.3¦1.6¦SingleEnemy¦res://VFX/Skills/BishiJiuxu.res¦snd_dash_pierce¦身形如虚影般绕过正面格挡，精准刺袭敌人最薄弱的要害部位。¦8¦MP
+skill_juetianliefeng¦Skill¦绝天烈风¦true¦Spin¦0.4¦Atk_Spear¦0.5¦1.8¦AllEnemies¦res://VFX/Skills/Liefeng.res¦snd_spear_whirl¦狂舞沉重长矛卷起猛烈旋风，横扫前方范围内的所有敌方目标。¦12¦MP
+skill_miejianxuelong¦Skill¦灭剑血陇¦true¦Charge¦0.4¦Atk_Heavy¦0.5¦2.4¦SingleEnemy¦res://VFX/Skills/MiejianXuelong.res¦snd_heavy_slash¦以自身精血化作凶戾剑芒刺向目标，以伤换伤的凶险剑术。¦15¦HP
